@@ -1,6 +1,7 @@
 +++
 title = "Sketch dump"
 date = 2026-11-14
+updated = 2026-11-26
 [taxonomies]
 characters = ["Miriel", "Aava"]
 [extra]
@@ -9,6 +10,7 @@ container_classes = "gallery-container"
 main_image = "thumbnail.jpg"
 main_image_alt = """A small collage of sketches in various mediums, with a sleeping Miriel the elf overlaid on top."""
 skip_main_image = true
+unseen_images = 1
 enable_webmentions = false
 mastodon_url = ""
 +++
@@ -112,6 +114,24 @@ In the last one she's topless with green shorts slouching in an armchair, sweati
     "Ink drawing of Miriel the elf wearing a revealing evening gown with a low neckline and a high slit along the thigh.
     It has decorative gems and ribbons underneath the breasts and thin drop sleeves leaving the shoulders bare.
     She's standing on a forest path that curves away from view behind her."
+  ]
+)}}
+
+## Ink portraits
+
+Some early experiments exploring painting with ink and water,
+later refined during [Inktober](/gallery/2026/inktober-2026/).
+
+{{ img_row(
+  paths=["portrait_1.jpg", "portrait_2.jpg"],
+  alts=[
+    "Bust portrait of Miriel the elf, looking towards the viewer and holding her braided hair under her hands.
+    It's drawn with a black fineliner pen and colored using bottled inks in a watercolor-like way.
+    Her freckles are splattered on by flicking a brush, and her hair is not drawn with line at all, only painted.",
+    "Bust portrait of Aava the mermaid looking directly at the viewer with a predatory grin,
+    hands in front of her face in a grasping gesture.
+    Besides the purple makeup on her face and the green scaly parts of her skin, it's painted with black ink of various opacities.
+    Her dark bob-cut hair looks very shiny.",
   ]
 )}}
 

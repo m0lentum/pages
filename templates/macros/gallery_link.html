@@ -36,6 +36,9 @@ as used in the gallery listing and some other places #}
                 </div>
                 {% endif %}
                 {% set img_count = page.assets | length %}
+                {% if page.extra.unseen_images %}
+                    {% set img_count = img_count - page.extra.unseen_images %}
+                {% endif %}
                 {% if img_count > 1 %}
                 <div class="count-badge">
                     <span>{{ img_count }} images</span>
