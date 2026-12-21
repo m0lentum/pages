@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="519.4624"
+   height="173.8629"
+   viewBox="0 0 137.44108 46.00122"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="rotation.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#232323"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="2.0000001"
+     inkscape:cx="212.24999"
+     inkscape:cy="104.74999"
+     inkscape:window-width="2436"
+     inkscape:window-height="1300"
+     inkscape:window-x="1140"
+     inkscape:window-y="76"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="0.5"
+       markerHeight="0.5"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="DartArrow"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Dart arrow"
+       markerWidth="0.75"
+       markerHeight="0.75"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         transform="scale(-0.5)"
+         id="path6" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-52.868076,-78.074974)">
+    <g
+       id="g15"
+       transform="translate(3.7347725e-8,1.9179326)">
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#DartArrow)"
+         d="M 72.711822,97.257054 H 66.031081"
+         id="path10" />
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#DartArrow)"
+         d="m 84.196478,106.17572 v 6.68074"
+         id="path9" />
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#DartArrow);stop-color:#000000;stop-opacity:1"
+         d="m 91.07372,89.902741 -4.36152,5.77299"
+         id="path2" />
+      <path
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#4bcdc9;fill-opacity:0.254902;stroke:#4bcdc9;stroke-width:0.734701;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+         d="M 72.711822,85.351014 V 106.1208 l 27.666388,0.13229 z"
+         id="path1" />
+    </g>
+    <path
+       style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#a4cd4b;stroke-width:0.52916661;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#Triangle)"
+       id="path3"
+       sodipodi:type="arc"
+       sodipodi:cx="121.00262"
+       sodipodi:cy="99.443733"
+       sodipodi:rx="2.623704"
+       sodipodi:ry="2.623704"
+       sodipodi:start="3.7826939"
+       sodipodi:end="1.1484688"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="m 118.89988,97.874553 a 2.623704,2.623704 0 0 1 2.8445,-0.947486 2.623704,2.623704 0 0 1 1.8759,2.338781 2.623704,2.623704 0 0 1 -1.54225,2.571062" />
+    <g
+       id="g14"
+       transform="translate(3.8307692,-0.12982902)">
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#DartArrow)"
+         d="m 149.03106,109.23795 -2.54114,6.17859"
+         id="path11" />
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#DartArrow)"
+         d="m 161.64774,102.0089 6.17859,2.54113"
+         id="path12" />
+      <path
+         style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#DartArrow);stop-color:#000000;stop-opacity:1"
+         d="m 149.21379,89.458875 3.68009,6.229545"
+         id="path13" />
+      <path
+         style="font-variation-settings:normal;opacity:1;vector-effect:none;fill:#4bcdc9;fill-opacity:0.254902;stroke:#4bcdc9;stroke-width:0.734701;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000;stop-opacity:1"
+         d="m 138.01993,104.70928 19.20863,7.90015 10.64574,-25.536543 z"
+         id="path14" />
+    </g>
+  </g>
+</svg>

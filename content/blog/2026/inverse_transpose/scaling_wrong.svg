@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="519.4624"
+   height="173.8629"
+   viewBox="0 0 137.44108 46.00122"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="scaling_wrong.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#232323"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="2.0000001"
+     inkscape:cx="305.49998"
+     inkscape:cy="-36.749998"
+     inkscape:window-width="2436"
+     inkscape:window-height="1300"
+     inkscape:window-x="1140"
+     inkscape:window-y="76"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="DartArrow"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Dart arrow"
+       markerWidth="0.75"
+       markerHeight="0.75"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         transform="scale(-0.5)"
+         id="path6" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-52.868076,-78.074974)">
+    <path
+       style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 74.250991,98.788664 1.48867,1.167131 -1.017295,1.371005"
+       id="path19"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 151.26268,98.565021 c 0.93189,0.557504 1.15483,1.394357 0.66883,2.510559 v 0"
+       id="path20"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="font-variation-settings:normal;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.52916661;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#DartArrow);stop-color:#000000"
+       d="m 78.19698,93.305284 -5.090538,6.737936"
+       id="path2" />
+    <path
+       style="font-variation-settings:normal;vector-effect:none;fill:#4bcdc9;fill-opacity:0.254902;stroke:#4bcdc9;stroke-width:0.857505;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
+       d="m 56.765935,87.992746 v 24.241394 l 32.290761,0.15441 z"
+       id="path1" />
+    <path
+       style="font-variation-settings:normal;fill:none;fill-opacity:0.254902;stroke:#ee8f2a;stroke-width:0.52916661;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-start:url(#DartArrow);stop-color:#000000"
+       d="m 159.23637,93.404375 -10.2609,6.640955"
+       id="path16" />
+    <path
+       style="font-variation-settings:normal;fill:#4bcdc9;fill-opacity:0.254902;stroke:#4bcdc9;stroke-width:0.79374991;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000"
+       d="m 116.03823,88.168299 v 23.892491 l 65.08783,0.15219 z"
+       id="path17" />
+    <path
+       style="font-variation-settings:normal;opacity:1;fill:none;fill-opacity:0.254902;stroke:#a4cd4b;stroke-width:0.529167;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#DartArrow)"
+       d="M 95.598276,100.22937 H 108.69515"
+       id="path18" />
+  </g>
+</svg>
