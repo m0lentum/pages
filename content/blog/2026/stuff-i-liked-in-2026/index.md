@@ -39,7 +39,7 @@ A vast achievement of a record that will stay with me for eons to come.
 **2. Loathe — A Stranger To You**<br/>
 This album was my first encounter with Loathe,
 so I had no idea what to expect, but it took them just a few minutes to completely pull me in.
-A journey of an album full of twists and turns, stops and starts,
+A rollercoaster of an album full of twists and turns, stops and starts,
 with a solid metalcore floor that it rarely lets you settle down on.
 
 **3. Brymir — What We Leave Behind**<br/>
@@ -113,7 +113,6 @@ More in no particular order, described by approximate subgenres:
 - **Atavistia — Old Gods Awaken** (folk-melodeath)
 - **Frozen Crown — The Legend of the Six Kings** (power)
 - **Protest The Hero — Within** (prog)
-- **Vanessa Funke — Aura** (melodeath)
 - **Carnation — Symphony In Flesh** (death)
 - **Wolves In The Throne Room — Estuary** (black)
 - **Entheos — Empty on the Inside** (prog/death)
